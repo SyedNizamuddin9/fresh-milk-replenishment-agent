@@ -1,0 +1,9 @@
+product_id,product_name,brand,category,sub_category,pack_size,shelf_life_days,supplier_id
+P001,Amul Taaza Milk 1L,Amul,Dairy,Toned Milk,1L,3,SUP001
+P002,Amul Taaza Milk 500ml,Amul,Dairy,Toned Milk,500ml,3,SUP001
+P003,Dodla Toned Milk 1L,Dodla,Dairy,Toned Milk,1L,3,SUP002
+P004,Dodla Full Cream Milk 1L,Dodla,Dairy,Full Cream Milk,1L,3,SUP002
+P005,Heritage Toned Milk 1L,Heritage,Dairy,Toned Milk,1L,3,SUP003
+P006,Heritage Full Cream Milk 500ml,Heritage,Dairy,Full Cream Milk,500ml,3,SUP003
+P007,Vijaya Double Toned Milk 1L,Vijaya,Dairy,Double Toned Milk,1L,3,SUP004
+P008,Vijaya Standardised Milk 500ml,Vijaya,Dairy,Standardised Milk,500ml,3,SUP004

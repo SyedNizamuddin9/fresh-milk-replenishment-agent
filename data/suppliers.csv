@@ -1,0 +1,5 @@
+supplier_id,supplier_name,brand,lead_time_days,region
+SUP001,Amul Regional Dairy Distributor,Amul,2,All India
+SUP002,Dodla Dairy Distribution Partner,Dodla,2,South
+SUP003,Heritage Fresh Dairy Supplier,Heritage,2,South
+SUP004,Vijaya Dairy Supply Network,Vijaya,3,South

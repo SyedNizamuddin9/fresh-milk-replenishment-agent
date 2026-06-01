@@ -1,0 +1,7 @@
+store_id,store_name,city,state,region,store_type
+S001,Reliance Fresh Hyderabad 1,Hyderabad,Telangana,South,Supermarket
+S002,Reliance Fresh Hyderabad 2,Hyderabad,Telangana,South,Supermarket
+S003,Reliance Smart Bengaluru 1,Bengaluru,Karnataka,South,Hypermarket
+S004,Reliance Fresh Pune 1,Pune,Maharashtra,West,Supermarket
+S005,Reliance Smart Delhi 1,Delhi,Delhi,North,Hypermarket
+S006,Reliance Fresh Chennai 1,Chennai,Tamil Nadu,South,Supermarket

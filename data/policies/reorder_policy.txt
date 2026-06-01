@@ -1,0 +1,21 @@
+Fresh Milk Replenishment Policy
+
+1. Fresh milk products must be reviewed daily because they have short shelf life and high daily demand.
+
+2. Milk SKUs such as Amul Taaza, Dodla Toned Milk, Heritage Milk, and Vijaya Milk should maintain safety stock for at least 1 day of expected sales.
+
+3. The replenishment forecast horizon for fresh milk is 3 days because milk shelf life is short and supplier delivery cycles are frequent.
+
+4. If current stock is below the reorder point, the SKU should be flagged as low stock.
+
+5. If forecasted 3-day demand is greater than current stock, the SKU should be marked as stock-out risk.
+
+6. Recommended reorder quantity should consider forecasted demand, current stock, supplier lead time, and safety stock.
+
+7. If stock coverage days are less than or equal to supplier lead time, the reorder should be treated as urgent.
+
+8. For milk SKUs with 3-day shelf life, overstocking should be avoided to reduce wastage and expiry loss.
+
+9. Store managers should prioritize SKUs where current stock is below reorder point and forecasted demand exceeds current stock.
+
+10. Brand-level SKU tracking is required because customer demand may vary between Amul, Dodla, Heritage, and Vijaya milk products.

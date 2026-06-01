@@ -1,0 +1,8 @@
+
+agvenv/
+__pycache__/
+*.pyc
+.env
+.git/
+.DS_Store
+retail_graph.png
